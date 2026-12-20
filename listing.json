@@ -1,0 +1,19 @@
+{
+  "name": "@liuhange/dsh-session-timer",
+  "displayName": { "en": "Session Timer", "zh": "会话计时与 Token 监控" },
+  "tagline": {
+    "en": "How long did this session take, and how many tokens did it burn?",
+    "zh": "这次会话用了多久、烧了多少 Token，一目了然"
+  },
+  "description": {
+    "en": "Session stopwatch and token meter: elapsed time, turns, user/assistant message counts, input/output tokens (real usage when present, otherwise CJK×0.6 + ASCII/4 estimate), average time per turn, and a warning when tokens cross the threshold (default 100000). Also scans recent DSH session logs. No config, no API key.",
+    "zh": "会话秒表 + Token 计量：已用时间、轮次、消息数、输入/输出 Token（有真实 usage 用真实值，否则按 CJK×0.6 + ASCII/4 估算）、平均每轮耗时，超过阈值（默认 10 万）自动提醒；还能扫描最近的 DSH 会话日志。零配置、零密钥。"
+  },
+  "tags": ["dsh", "timer", "tokens", "cost", "session", "usage"],
+  "tools": ["session_timer_log", "session_timer_report", "session_timer_reset", "session_timer_scan"],
+  "commands": ["timer"],
+  "install": "dsh plugin --profile web add @liuhange/dsh-session-timer",
+  "compat": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20", "l5": true },
+  "license": "MIT",
+  "price": 0
+}

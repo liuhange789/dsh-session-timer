@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session Timer",
+    "description": "Session stopwatch and token meter: elapsed time, turns, input/output tokens, average time per turn and a threshold warning."
+  }
+}

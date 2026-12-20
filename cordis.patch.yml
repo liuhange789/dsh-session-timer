@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-session-timer
+      name: "dsh-session-timer"
