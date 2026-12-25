@@ -1,15 +1,27 @@
 {
   "name": "@liuhange/dsh-session-timer",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Session stopwatch and token meter: elapsed time, turns, estimated or real input/output tokens, average time per turn and a threshold warning. No config, no API key.",
-  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "timer", "tokens", "cost", "session", "usage", "计时", "token"],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "timer",
+    "tokens",
+    "cost",
+    "session",
+    "usage",
+    "计时",
+    "token"
+  ],
   "author": "liuhange",
   "license": "MIT",
   "type": "module",
   "main": "./lib/index.js",
   "exports": {
     ".": "./lib/index.js",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./client": "./lib/client.js"
   },
   "files": [
     "lib",
@@ -23,6 +35,12 @@
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "slots"
+      ]
     }
   },
   "scripts": {
@@ -45,6 +63,6 @@
   },
   "publishConfig": {
     "access": "public",
-    "provenance": true
+    "provenance": false
   }
 }
